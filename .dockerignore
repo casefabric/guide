@@ -16,6 +16,5 @@ Dockerfile
 .dockerignore
 CLAUDE.md
 README.md
-amplify.yml
 yarn.lock
 .circleci

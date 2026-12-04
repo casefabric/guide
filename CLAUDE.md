@@ -35,8 +35,6 @@ docker run --rm -p 8080:8080 --read-only --tmpfs /tmp --cap-drop ALL --security-
 
 Every push to `main` runs `.circleci/config.yml`: it builds the image, pushes it to Docker Hub as `casefabric/guide:latest` (the only tag published) and restarts the Hostim app `guide` in project `hpr-30b34483`; Hostim pulls `latest` again on restart, so the restart is the deploy. Credentials come from the CircleCI context `website-hostim`, shared with the `casefabric-website` repository, whose pipeline this one is modelled on.
 
-`amplify.yml` is the former AWS Amplify build; it is kept in step with the build output (`website/build`) but is not the deployment path.
-
 ## Structure and conventions
 
 - `docs/<section>/<name>.md`: one folder per sidebar section. Each file starts with front matter `id`, `title`, `sidebar_label`; the `id` equals the file name, and the doc id used in the sidebar is `<folder>/<name>`. Front matter is strict YAML: quote a value that contains `: ` (`title: "Chapter 1: Create dossier"`) and never leave a key empty.
