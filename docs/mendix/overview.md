@@ -17,7 +17,7 @@ The best way to get started with the DCM module is to do the [Introduction to Dy
 ## What is available
 
 After installation of the DCM Marketplace Add-on, you will have the option to design case models 
-right from Studio Pro - See [Design Case Models](designmodels) for more information.
+right from Studio Pro - See [Design Case Models](designmodels.md) for more information.
 
 These models are thereafter available in the Mendix Runtime and a number of java actions allow you
 to start an instance of the designed model and interact with it down the line by using the provided 
@@ -38,7 +38,7 @@ case management application. The Mendix app created can be deployed on any exist
 Mendix runtime environment.
 
 More information on the structure of the DCM module for mendix is found at the 
-[DCM Add-On Architecture](architecture) page.
+[DCM Add-On Architecture](architecture.md) page.
 
 ## Availability
 

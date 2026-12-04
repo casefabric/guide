@@ -6,7 +6,7 @@ sidebar_label: Do we need extensions?
 
 ## Introduction
 
-[CMMN](../cmmn/overview) is a official language intended to express the proceedings of a case.<br/>
+[CMMN](../cmmn/overview.md) is a official language intended to express the proceedings of a case.<br/>
 CaseFabric Engine interprets CMMN and provides a runtime for handling cases.
 
 In the daily practice of building software solutions, CMMN is not a _solve-all_.
@@ -27,6 +27,6 @@ As you can see in the example, CaseFabric provides for extensions at the level o
 
 ## CaseFabric Extensions
 CaseFabric provides for the following extensions to CMMN
-- [Fault Handling](fault-handling)
-- [Workflow extensions](workflow)
-- [Business Identifiers](business-identifiers)
+- [Fault Handling](fault-handling.md)
+- [Workflow extensions](workflow.md)
+- [Business Identifiers](business-identifiers.md)

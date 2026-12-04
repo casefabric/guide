@@ -12,7 +12,7 @@ Both properties and children of a Case File item can be put in the same JSON doc
 
 The Case File holds the data contained in the case instance. You can retrieve it through the below **GET** method. It will return a JSON structure with all data of the Case File. 
 
-![Image](assets/api/caseFileAPI.png)
+![Image](../assets/api/caseFileAPI.png)
 
 ## Changing the Case File
 

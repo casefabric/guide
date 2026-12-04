@@ -11,7 +11,7 @@ If, however, you are new to CMMN: here you can find a little bit more info about
 ## CMMN Background
 First some dry facts.
 
-![Image](assets/cmmn/objectmanagementgroup.png)
+![Image](../assets/cmmn/objectmanagementgroup.png)
 
 The Case Management and Model Notation was introduced in May 2014 by the [Object Management Group](https://www.omg.org).
 

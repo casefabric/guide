@@ -37,9 +37,9 @@ The configuration for the event journal is done through that standard pekko pers
 > **`url = "jdbc:sqlserver://...;DatabaseName=event-journal;sendStringParametersAsUnicode=false;`**
 >
 
-- [Example configuration for Cassandra](assets/engine/configuration/cassandra.conf)
+- [Example configuration for Cassandra](../assets/engine/configuration/cassandra.conf)
   <br/> The Cassandra configuration uses Cassandra as Event Journal, and PostgreSQL as Query DB.
-- [Example configuration for JDBC](assets/engine/configuration/jdbc.conf)
+- [Example configuration for JDBC](../assets/engine/configuration/jdbc.conf)
 
 ## CaseFabric specific settings
 

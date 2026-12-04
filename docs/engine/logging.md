@@ -7,7 +7,7 @@ sidebar_label: Logging
 ## Introduction
 CaseFabric has multiple logging configuration options. On the one hand they are developer oriented, on the other hand they are operational.
 For the operational logging CaseFabric uses standard [Logback](http://logback.qos.ch/) libraries.
-Developers can also use this logging, but since it can be somewhat overwhelming, the case engine also has support for case instance specific [**debugging**](../designer/debug-case).
+Developers can also use this logging, but since it can be somewhat overwhelming, the case engine also has support for case instance specific [**debugging**](../designer/debug-case.md).
 
 ## Configuration of Logback
 Inside the docker setup of the CaseFabric engine, there is a folder `./src/conf`.
@@ -16,7 +16,7 @@ This directory holds 2 files, `local.conf` and `logback.xml`.
 This document will not describe the full options that are possible with Logback. But a couple of things are important to mention.
 Here is screenshot of the contents for ease of reference while reading this page.
 
-![Image](assets/engine/logback-sample.png)
+![Image](../assets/engine/logback-sample.png)
 
 
 ### Appenders
@@ -28,7 +28,7 @@ It holds a simple pattern that prints timestamp information in front of each mes
 
 <p/>
 
-![Image](assets/engine/logback-appenders.png)
+![Image](../assets/engine/logback-appenders.png)
 
 <p/>
 
@@ -43,7 +43,7 @@ There are too many options to describe here. Please checkout the Logback communi
 
 <p/>
 
-![Image](assets/engine/logback-filename-pattern.png)
+![Image](../assets/engine/logback-filename-pattern.png)
 
 <p/>
 
@@ -59,7 +59,7 @@ Please note that the `root` also tells which appenders to use.
 
 <p/>
 
-![Image](assets/engine/logback-loggers.png)
+![Image](../assets/engine/logback-loggers.png)
 
 <p/>
 

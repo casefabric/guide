@@ -8,7 +8,7 @@ Executing a case means that case workers execute tasks, post the completion of t
 
 First, you need to know which tasks are avaliable. For this,  retrieve all **discretionary tasks**. Next, you can plan the discretionary task which will become a *planned item*. Then, you can retrieve all **planned items**.
 
-> See for further exploration of retrieving this information [Retrieving cases and tasks](query-cases-tasks).
+> See for further exploration of retrieving this information [Retrieving cases and tasks](query-cases-tasks.md).
 
 On human tasks and planned discretionary items you can perform **workflow actions**. Next you can perform **lifecycle actions** on all planned items. 
 
@@ -39,4 +39,4 @@ Using workflow, a user fulfilling a role in a case instance can claim, revoke or
 
 You can orchestrate this workflow of planned human tasks using the below APIs.
 
-![Image](assets/api/taskAPI.png)
+![Image](../assets/api/taskAPI.png)

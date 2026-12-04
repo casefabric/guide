@@ -10,7 +10,7 @@ The Mendix Dynamic Case Management Add-On is a marketplace module embedded into 
 Basically a set of java actions with supporting jar files are added to the App and by running 
 the startup action in a startup microflow, the case engine becomes operational. 
 
-![Architecture](assets/mendix/DCM_Architecture.png)
+![Architecture](../assets/mendix/DCM_Architecture.png)
 
 The case engine as such is based on persistent actors using event sourcing. All supporting data is stored 
 in the configured mendix database prefixed by ```casemanagement$```.
@@ -45,11 +45,11 @@ After adding DCM to your App project, the folder structure is extended with:
 
 ### Case engine runtime
 
-More detailed [information on the case engine runtime](../engine/overview) 
+More detailed [information on the case engine runtime](../engine/overview.md) 
 
 ### Case file structure and Entity structure compatibility
 
-Entities are used as input and output for interaction with the case. More details on how to use that are found in [Design Case Models](designmodels)
+Entities are used as input and output for interaction with the case. More details on how to use that are found in [Design Case Models](designmodels.md)
 
 ### Entity and Case File integration
 

@@ -1,6 +1,6 @@
 ---
 id: part2
-title: Chapter 2: Dependencies
+title: "Chapter 2: Dependencies"
 sidebar_label: Chapter 2
 ---
 ### Use Case Step

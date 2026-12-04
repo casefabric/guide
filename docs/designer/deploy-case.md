@@ -7,7 +7,7 @@ sidebar_label: Deploying
 Within the Halo of the Case Plan you can select the **Deploy** option.
 
 
-![Image](assets/designer/deploy.png)
+![Image](../assets/designer/deploy.png)
 
 
 ## View CMMN
@@ -24,6 +24,6 @@ The Deploy button does not do much. It will **NOT** deploy the model into the Ca
 
 By default this will write into `/repository_deploy`.
 
-In the default configuration of [Getting Started](../getting-started/overview), the CaseFabric Engine has been configured to read definitions from the same folder as where the IDE deploys definitions.
+In the default configuration of [Getting Started](../getting-started/overview.md), the CaseFabric Engine has been configured to read definitions from the same folder as where the IDE deploys definitions.
 
 This scenario is pretty straightforward and a simple mechanism to help developers quickly deploy and test their case models.

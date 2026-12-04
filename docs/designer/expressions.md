@@ -11,14 +11,14 @@ CMMN supports expressions in many different places of the case model.
 It however is not very explicit about the actual implementation, other than specifying the expression language and the expression body.
 The body must be a `String`. Some expressions must result in a `Boolean` value.
 
-![Image](assets/designer/cmmn-expression.png)
+![Image](../assets/designer/cmmn-expression.png)
 
 ### Default language
 
 Each expression inside a case model needs a different language. But, as we can read in the above snippet of the CMMN 1.1 version, the language can take a default from the overall definition.
 Inside the Case Designer this can be set at the case level properties.
 
-![Image](assets/designer/default-language.png)
+![Image](../assets/designer/default-language.png)
 
 ## CaseFabric Expressions - Pick the language of choice
 
@@ -34,14 +34,14 @@ The engine ships with a number of languages - but the default language of choice
 
 ### Case model expressions
 Expressions can be used in the following places of a case model
-- Tasks (see also [parameter-mapping](parameter-mapping))
+- Tasks (see also [parameter-mapping](parameter-mapping.md))
 - Entry and exit criteria - if only
 - Item control - repeat & require
 - Planning - Applicability rules
 - Timer expressions
 - Workflow assignment and due dates
 
-![Image](assets/designer/various-expressions.png)
+![Image](../assets/designer/various-expressions.png)
 
 ## Expression Context
 In quite a few occasions, the context of the expression is required as an input parameter to the expression.
@@ -72,9 +72,9 @@ For item control rules (repeat, required), criterion if parts and applicability 
 This section describes the properties and methods available on the root `case` object.
 | Name       | Description   | 
 |------------|------------|
-| `plan` | The case plan, see [Case Plan API]()  |
+| `plan` | The case plan, see Case Plan API  |
 | `file` | A reference to the Case File, which enables access by name, e.g. `case.file.Greeting` returns the value of the `Greeting` case file item |
-| `team` | The case team, see [Case Team API]() |
+| `team` | The case team, see Case Team API |
 | `id` | The case instance identifier | 
 | `name` | The name of the case definition | 
 | `tenant` | The name of the tenant in which the case instance is running | 
