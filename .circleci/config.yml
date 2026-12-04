@@ -1,26 +1,81 @@
 version: 2.1
+
+# Every push to main builds the image, pushes it to Docker Hub as casefabric/guide:latest and
+# restarts the Hostim app `guide` in the project "CaseFabric website". Hostim pulls a `latest`
+# image again on restart, so the restart is the deploy
+# (https://hostim.dev/docs/apps/deploy-from-docker/).
+#
+# Other branches and tags do not build or deploy anything, and no other image tag is published.
+#
+# Context `website-hostim` (shared with the casefabric-website project) provides DOCKER_API_KEY
+# (Docker Hub organization access token of `casefabric` with push rights on the repository; the
+# login name is the organization) and HOSTIM_API_KEY (Hostim API token with "Read" and "Update"
+# permission on the project).
+
+parameters:
+  image:
+    description: Docker Hub repository, <organization>/<name>
+    type: string
+    default: casefabric/guide
+  hostim-project:
+    # Project "CaseFabric website". If the API refuses the ID, use the project name.
+    description: Hostim project that holds the app (project ID from the Hostim console)
+    type: string
+    default: hpr-30b34483
+  hostim-app:
+    description: Hostim app that runs the `latest` image
+    type: string
+    default: guide
+
 jobs:
-  deploy-website:
-    docker:
-      - image: circleci/node:10.20.1
+  publish:
+    # Machine executor: Docker with BuildKit, which the Dockerfile needs (COPY --chmod).
+    machine:
+      image: ubuntu-2404:current
+    resource_class: medium
+    environment:
+      IMAGE: << pipeline.parameters.image >>
     steps:
       - checkout
       - run:
-          name: Deploying to Github pages
+          name: Build image
+          command: docker build --pull -t "$IMAGE:latest" .
+      - run:
+          name: Push image to Docker Hub
           command: |
-            git config --global user.email "$GIT_EMAIL"
-            git config --global user.name "$GIT_USER"
-            echo "machine github.com login $GIT_USER password $GIT_TOKEN" > ~/.netrc
-            cd website
-            yarn install
-            ORGANIZATION_NAME="cafienne" PROJECT_NAME="cafienne.github.io" CUSTOM_COMMIT_MESSAGE="Deploy website" GIT_USER=$GIT_USER yarn run publish-gh-pages
+            echo "$DOCKER_API_KEY" | docker login -u "${IMAGE%%/*}" --password-stdin
+            docker push "$IMAGE:latest"
+            docker logout
+
+  restart:
+    docker:
+      - image: cimg/base:current
+    resource_class: small
+    environment:
+      HOSTIM_PROJECT: << pipeline.parameters.hostim-project >>
+      HOSTIM_APP: << pipeline.parameters.hostim-app >>
+    steps:
+      - run:
+          name: Restart Hostim app (pulls the new latest image)
+          command: |
+            curl --fail-with-body -sS -X POST \
+              --retry 3 --retry-delay 5 --max-time 60 \
+              -H "Authorization: Bearer $HOSTIM_API_KEY" \
+              "https://api.hostim.dev/api/projects/$HOSTIM_PROJECT/apps/$HOSTIM_APP/restart"
+            echo
 
 workflows:
-  version: 2
-  build_and_deploy:
+  build-and-deploy:
     jobs:
-      - deploy-website:
-          context: automation-context
+      - publish:
+          context: website-hostim
           filters:
             branches:
-              only: master
+              only: main
+      - restart:
+          context: website-hostim
+          requires:
+            - publish
+          filters:
+            branches:
+              only: main

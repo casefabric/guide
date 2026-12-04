@@ -1,6 +1,6 @@
 ---
 id: part1
-title: Chapter 1: Create dossier
+title: "Chapter 1: Create dossier"
 sidebar_label: Chapter 1
 ---
 

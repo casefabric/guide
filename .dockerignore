@@ -1,0 +1,21 @@
+# Only what the Docusaurus build and nginx need goes into the build context:
+# docs/, website/ (without generated files) and docker/.
+.git
+.gitignore
+.claude
+.idea
+.vscode
+.DS_Store
+**/.DS_Store
+**/node_modules
+website/build
+website/.docusaurus
+website/package-lock.json
+custom-picture-sources
+Dockerfile
+.dockerignore
+CLAUDE.md
+README.md
+amplify.yml
+yarn.lock
+.circleci

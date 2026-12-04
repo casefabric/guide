@@ -16,7 +16,7 @@ The Generic UI has a simple structure. When a user logs in, the list of tasks an
 - **Start Case** will render a list of possible cases that the user can start.
 - **My Cases** contains the list of cases in which the user participates.
 
-![Image](assets/ui/myTasks.png)
+![Image](../assets/ui/myTasks.png)
 
 ## Individual Case and Task Instances
 Navigating into a task or case will render that specific instance.
@@ -62,4 +62,4 @@ For instance, the JSON for starting the business application Hello World looks l
      }
    }
 ```
-If you want to learn more on how to use this method, go to [How to use task UI rendering](genericUIHTM).
+If you want to learn more on how to use this method, go to [How to use task UI rendering](genericUIHTM.md).

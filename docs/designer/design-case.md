@@ -6,9 +6,9 @@ sidebar_label: Designing
 
 This section gives a brief overview of how the IDE supports modeling CMMN Case models.
 
-> This page assumes you have a [**basic understanding of CMMN**](../cmmn/overview)
+> This page assumes you have a [**basic understanding of CMMN**](../cmmn/overview.md)
 
-![Image](assets/designer/casemodel.png)
+![Image](../assets/designer/casemodel.png)
 
 ## ShapeBox
 To the left of the canvas is the ShapeBox. This contains all types of CMMN elements that you can put to the drawing.

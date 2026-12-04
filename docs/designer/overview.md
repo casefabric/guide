@@ -14,13 +14,13 @@ It provides a means to quickly build, validate and deploy case models that fully
 
 ## CaseFabric Designer fits _your_ development system
 
-![Image](assets/designer/devtools.png)
+![Image](../assets/designer/devtools.png)
 
 ## What runs in your browser?
 
 The CaseFabric Designer contains a graphical designer for CMMN models.
 
-![Image](assets/designer/ide.png)
+![Image](../assets/designer/ide.png)
 
 But there is more to it.
 

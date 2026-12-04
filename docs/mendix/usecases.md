@@ -13,7 +13,7 @@ First of all, you need to add the DCM Startup Flow to the 'After Startup' App se
 The java action to be added to your startup flow can be found in the toolbox underneath the Case management
 section and is called 'Case management startup'.
 
-After [deploying the model](usecases#deploy-the-model) you are able to use the 'Start case' action in order to start execution
+After [deploying the model](usecases.md#deploy-the-model) you are able to use the 'Start case' action in order to start execution
 of the case model deployed. 
 
 When the case has started, there will be a WaitForTaskToken including a CaseInstanceId that allows you to interact with that specific case. 
@@ -31,8 +31,8 @@ when you need to debug your case model.
 
 ## Deploy the model
 
-[Deploying a case](../designer/deploy-case) works as described but there are some limitations. 
-![Deploy Screen](assets/mendix/deploy_screen.png)
+[Deploying a case](../designer/deploy-case.md) works as described but there are some limitations. 
+![Deploy Screen](../assets/mendix/deploy_screen.png)
 Press 1 to open the deploy screen and press 2 to deploy the case. 
 
 The Server Validation button does not work via Studio Pro as it needs a running case engine at this moment. 
@@ -59,8 +59,8 @@ Input Parameters
 
 Input parameters need to be defined at case level
 
-![Case Parameter Mapping](assets/mendix/case_parameter_mapping.png)
-More details on [Parameter Mapping](../designer/parameter-mapping)
+![Case Parameter Mapping](../assets/mendix/case_parameter_mapping.png)
+More details on [Parameter Mapping](../designer/parameter-mapping.md)
 
 Input parameters end up as case file items in the case. This is a json structured tree of data specific
 for the case instance. This input is given via an Entity and its connected associations as designed via
@@ -69,7 +69,7 @@ the case file structure in the case modeler.
 The Case Team
 
 Every case instance, runs with their own team. So when you start a case, you need to specify
-Mendix users and roles connected to the [Case Team](../engine/authorization#case-team) This allows these 
+Mendix users and roles connected to the [Case Team](../engine/authorization.md#case-team) This allows these 
 users and/or roles to participate in the proceedings of the specific case instance. 
 
 Note that the CaseFabric case team authorizations are more extended. At this moment, only user and role

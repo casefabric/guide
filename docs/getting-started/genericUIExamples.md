@@ -5,13 +5,13 @@ sidebar_label: Two business applications
 ---
 
 ## HelloWorld
-Let's start with Hello World. A user can send a greeting to another user. From the Generic UI, navigate to Start Case and select the HelloWorld case definition. That will render the following user interface. The form is based on the JSON shown in [CaseFabric UI](genericUI).
+Let's start with Hello World. A user can send a greeting to another user. From the Generic UI, navigate to Start Case and select the HelloWorld case definition. That will render the following user interface. The form is based on the JSON shown in [CaseFabric UI](genericUI.md).
 
-![Image](assets/ui/startUIhelloWorld.png)
+![Image](../assets/ui/startUIhelloWorld.png)
 
 In the UI above some user that is known as The administrator sends Lana the greeting “goedemorgen”. Lana can read this message once she has logged in into CaseFabric UI. There she will see a Task “Receive Greeting and respond” assigned to her. She can now respond to The administrator. The administrator will receive the response and after that he or she can complete the case. The myCases UI will show the following:
 
-![Image](assets/ui/helloWorldCompleted.png)
+![Image](../assets/ui/helloWorldCompleted.png)
 
 You can try it yourself when you have access to the `getting-started` repository. The environment contains some predefined user next to the administrator that you can use in the demo: Lana, Gerald, Hank and Suzy.
 
@@ -22,7 +22,7 @@ Travel Request has a more elaborated case model. It supports a common procedure 
 
 Using CaseFabric, you can break down this request into smaller processes: Requesting Travel, Approving Travel, and Submitting the Expenses, as shown in the model below.
 
-![Image](assets/ui/modelTravel.png)
+![Image](../assets/ui/modelTravel.png)
 
 We can make sure there are no more incomplete request forms by requiring specific information before it is submitted. We can define an approver role so that once the travel request is created, the appropriate supervisor is notified of the request. After approval, the process automatically moves onto the final step and lets the requestor know their request is approved. It assigns them a new task to submit their travel expenses after the trip.
 
@@ -98,6 +98,6 @@ Next in the executing of the case, Lana should perform the human task Receive Gr
 ### Executing a task
 Executing the task results in a call to the API-method **POST /tasks/{taskId}/complete**. The taskId is the ID-value in the JSON structure that refers to the Human Task Receive Greeting and Send Response. The transition is one of the actions that sets the state of the plan item lifecycle, default “complete”.
 
-![Image](assets/ui/postTask.png)
+![Image](../assets/ui/postTask.png)
 
 Now, Lana has sent in a transition in the life cycle of a plan item. CaseFabric will evaluate this transition and accordingly set other plan item states to available, disabled, or completed.

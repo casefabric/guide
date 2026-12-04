@@ -4,7 +4,7 @@ title: Getting Started
 sidebar_label: Introducing CaseFabric Demo
 ---
 
-CaseFabric Demo is an environment that holds [two examples](genericUIExamples).
+CaseFabric Demo is an environment that holds [two examples](genericUIExamples.md).
 
 - Hello World
 - Travel Request
@@ -15,6 +15,6 @@ Travel Request shows a little more complex flow, including technical examples fo
 
 The demo environment consists of
 
-- [Case Designer](../designer/overview), a place to model cases
-- [Case Engine](../engine/overview), the heart of the system that executes case models (see the [REST API](../api/overview)).
-- [Generic UI](genericUI), providing a simple user interface that helps demostrating and debugging the flow of the case application.
+- [Case Designer](../designer/overview.md), a place to model cases
+- [Case Engine](../engine/overview.md), the heart of the system that executes case models (see the [REST API](../api/overview.md)).
+- [Generic UI](genericUI.md), providing a simple user interface that helps demostrating and debugging the flow of the case application.

@@ -4,12 +4,10 @@ frontend:
     build:
       commands:
         - cd website
-        - yarn install
+        - yarn install --frozen-lockfile
         - yarn build
-        - ls build/casefabric-guide
-        - pwd
   artifacts:
-    baseDirectory: website/build/casefabric-guide/
+    baseDirectory: website/build/
     files:
       - "**/*"
   cache:

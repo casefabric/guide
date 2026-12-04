@@ -1,6 +1,6 @@
 ---
 id: part4
-title: Chapter 4: Subcases 
+title: "Chapter 4: Subcases"
 sidebar_label: Chapter 4
 ---
 ## Use Case Step

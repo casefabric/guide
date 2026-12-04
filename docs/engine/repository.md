@@ -5,7 +5,7 @@ sidebar_label: Repository
 ---
 
 ## Introduction
-The CaseFabric Engine runs CMMN based case instances. [CMMN](../cmmn/overview) is the official language to describe the definition of a case.
+The CaseFabric Engine runs CMMN based case instances. [CMMN](../cmmn/overview.md) is the official language to describe the definition of a case.
 If you want to start a case in the CaseFabric Engine, you must provide the definition.
 
 **Start Case example**
@@ -20,7 +20,7 @@ HTTP:POST from [sending-user] to http://localhost:2027/cases
   "tenant": "World-Wide-Test-Tenant",
 }
 ```
-The **definition** property is topic of interest for this page. The remainder of the format is explained in the [CaseFabric API](../api/start-case) section.
+The **definition** property is topic of interest for this page. The remainder of the format is explained in the [CaseFabric API](../api/start-case.md) section.
 <br/>In this example, **definition** seems to refer to some sort of .xml file called _helloworld_.
 
 But how does the CaseFabric Engine know where to find that file? This is achieved through the CaseFabric Repository.
@@ -52,7 +52,7 @@ Most use cases of the CaseFabric Engine can be handled with the File Based Repos
 Nevertheless, CaseFabric Engine has made the repository a configurable interface. You can configure this in the **application.conf** through the **provider** property.
 
 
-![Image](assets/engine/repository-configuration.png)
+![Image](../assets/engine/repository-configuration.png)
 
 
 Please contact us when you have a use case that requires a custom repository.
@@ -74,7 +74,7 @@ In the configuration file you can specify the following parameters for the File 
 CaseFabric ships out of the box with a special implementation that can be configured by setting the provider to **`org.casefabric.cmmn.repository.StartCaseDefinitionProvider`**
 
 
-![Image](assets/engine/repository-configuration-scdp.png)
+![Image](../assets/engine/repository-configuration-scdp.png)
 
 
 The implementation does not support listing, loading, deploying or reading like the File Base Repository.

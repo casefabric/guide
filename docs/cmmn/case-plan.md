@@ -38,7 +38,7 @@ For both implementations you can add using their `Editors` the input and output 
 
 Next, in the *process task implementation* you can add an URI that calls the real implementation, eg using `<casefabric:implementation xmlns:casefabric="com.casefabric" class="com.casefabric.cmmn.instance.process.http.HTTPCallDefinition" async="true"/>`.
 
-For using the Human Task Model, see [How to use task UI rendering](../getting-started/genericUIHTM).
+For using the Human Task Model, see [How to use task UI rendering](../getting-started/genericUIHTM.md).
 ​
 
 ## EventListener

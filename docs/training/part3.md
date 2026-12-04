@@ -1,6 +1,6 @@
 ---
 id: part3
-title: Chapter 3: Case Team
+title: "Chapter 3: Case Team"
 sidebar_label: Chapter 3
 ---
 ### Use Case Step

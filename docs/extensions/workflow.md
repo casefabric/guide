@@ -4,7 +4,7 @@ title: Workflow Extensions for a HumanTask
 sidebar_label: Workflow
 ---
 
-![Image](assets/extensions/workflow-extensions.png)
+![Image](../assets/extensions/workflow-extensions.png)
 
 ## Overview
 
@@ -39,7 +39,7 @@ Note that the extra lifecycle steps are optional. E.g. a user with the proper au
 
 When a task becomes `Active`, it is in sub-state `Unassigned`. It can then be claimed by or assigned to team members with appropriate authorization.
 
-![Image](assets/extensions/task-lifecycle-api.png)
+![Image](../assets/extensions/task-lifecycle-api.png)
 
 If a task is claimed by a user (or assigned to a user), that user becomes both `owner` and `assignee`, and the task goes into sub-state `Assigned`.
 
@@ -51,7 +51,7 @@ This process can be reverted through the `revoke` action.
 
 The image shows the available options to implement and extend the CMMN Human Task described below.
 
-![Image](assets/extensions/workflow-properties.png)
+![Image](../assets/extensions/workflow-properties.png)
 
 > Performer role is defined in CMMN.
 > <br />Due Date, Dynamic Assignment, 4-eyes and Rendez-Vous are CaseFabric extensions.
@@ -69,21 +69,21 @@ CMMN supports Human Task Authorization through the notion of the "Performer" rol
 
 The due date of a Human Task can be filled through an expression.
 
-![Image](assets/extensions/duedate-assignment.png)
+![Image](../assets/extensions/duedate-assignment.png)
 
 The expression is evaluated in the optional context of a Case File Item, similar to other expressions in CMMN.
 
 Due date does not imply any behavior in the case engine. It is merely a date/time field that is passed on to the query database,
 where it can be used to select, filter and sort tasks.
 
-![Image](assets/extensions/duedate-query.png)
+![Image](../assets/extensions/duedate-query.png)
 
 ### Dynamic Assignment
 
 Upon activating a task, it can be directly assigned to a specific user through an expression.
 <br />This option can be used in addition to the REST API for assigning tasks.
 
-![Image](assets/extensions/dynamic-assignment.png)
+![Image](../assets/extensions/dynamic-assignment.png)
 
 > Note: task assignment (or delegation) does ***not*** validate user existence.
 
@@ -104,7 +104,7 @@ Dynamic task assignment is done through the model definition, and can therefore 
 In order to more easily explain the typical workflow patterns Four-Eyes and Rendez-Vous we use a somewhat modified version of the Hello World case.
 <br/>The first task in the case, is to compose and send the greeting. The second task is to receive it and reply to it. And the third task is to read the reply.
 
-![Image](assets/extensions/modified-helloworld.png)
+![Image](../assets/extensions/modified-helloworld.png)
 
 Obviously, the second task is to be done by someone else than the person sending the greeting. And, reading the response is to be done by the person that originally sent the greeting.
 
@@ -115,13 +115,13 @@ The workflow patterns Four-Eyes and Rendez-Vous can enforce this.
 In the Four Eyes configuration, we can ensure that 2 tasks are performed by 2 different users.
 <br/>The below checkbox indicates that the tasks "Send Greeting" and "Receive Greeting and Send Response" must be performed by 2 different users.
 
-![Image](assets/extensions/four-eyes.png)
+![Image](../assets/extensions/four-eyes.png)
 
 #### Rendez Vous
 
 Through Rendez Vous, the opposite of Four Eyes can be enforced: 2 tasks are to be performed by the same user.
 
-![Image](assets/extensions/rendez-vous.png)
+![Image](../assets/extensions/rendez-vous.png)
 
 #### Combining Rendez Vous and Four Eyes
 
@@ -138,7 +138,7 @@ Needless to say that the complexity of these scenarios may lead to configuration
 The Case Designer allows making such "mistakes" during modeling. The CaseFabric Engine is more precise.
 When validating the model, the engine will recognize invalid configurations.
 
-![Image](assets/extensions/combined-four-eyes-rendez-vous.png)
+![Image](../assets/extensions/combined-four-eyes-rendez-vous.png)
 
 ## Reusable HumanTask implementations
 
@@ -147,11 +147,11 @@ You can drag/drop them onto any case model in order to create a Human Task with 
 <br />The implementation of the Human Task is stored as a separate document with extension `.humantask`.
 <br />This enables fine-grained source control and reusability across other cases.
 
-![Image](assets/extensions/reusable-implementations.png)
+![Image](../assets/extensions/reusable-implementations.png)
 
 ## Form definitions for CaseFabric generic User Interface
 
-The [**CaseFabric UI**](../getting-started/genericUI) can be used to render any case modeled with Case Designer.
+The [**CaseFabric UI**](../getting-started/genericUI.md) can be used to render any case modeled with Case Designer.
 
 The CaseFabric UI renders Human Tasks with the help of 2 open source frameworks that can interpret JSON Schema.
 
@@ -167,7 +167,7 @@ The format of the task model needs 2 properties
 
 Case Designer supports basic JSON validation and a simple preview of the form.
 
-![Image](assets/extensions/task-form-rendering.png)
+![Image](../assets/extensions/task-form-rendering.png)
 
 > Note: CaseFabric Engine does not put any restrictions on the content of the task model. <br/> The information is passed through the engine as a string and then gets stored into the query database.
 
@@ -175,7 +175,7 @@ Case Designer supports basic JSON validation and a simple preview of the form.
 
 Next to completing a task, CaseFabric supports saving intermediate task output and output validation.
 
-![Image](assets/extensions/task-data-api.png)
+![Image](../assets/extensions/task-data-api.png)
 
 ### Saving intermediate task data
 
@@ -192,7 +192,7 @@ titled `R`. With this checkbox, it is possible to mark an output parameter as `r
 
 If the parameter has no value, the task cannot be completed.
 
-![Image](assets/extensions/mandatory-output.png)
+![Image](../assets/extensions/mandatory-output.png)
 
 ### Intermediate validation
 
@@ -208,4 +208,4 @@ The content to validate is posted to the CaseFabric Engine. The engine then invo
 - If the REST service returns with some JSON, the content is considered invalid, but CaseFabric Engine also responds `202 Accepted`, along with the JSON received from the service.
 - If the REST service is unavailable or returns an error, the CaseFabric Engine responds with `400 Bad Request`.
 
-![Image](assets/extensions/task-output-validation.png)
+![Image](../assets/extensions/task-output-validation.png)

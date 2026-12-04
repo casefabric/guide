@@ -10,7 +10,7 @@ The CMMN language has very little support for handling task failures.
 <br/>
 Task failures may typically occur when a web service cannot be reached due to outage.
 
-![Image](assets/extensions/classic-fault-handling-model.png)
+![Image](../assets/extensions/classic-fault-handling-model.png)
 **Classic fault handling**
 
 The image above shows an example of fault handling through modeling with pure CMMN.
@@ -23,7 +23,7 @@ The big conceptual drawback here is that new instances of the task "Repeating Ca
 <br/>
 There is no option to reactivate the task from a modeling perspective, even though the state machine of Task / Stage below suggests there is one.
 
-![Image](assets/engine/taskStageLifeCycle.png)
+![Image](../assets/engine/taskStageLifeCycle.png)
 
 
 ### "Failed" is a semi-terminal state / State transitions do not bubble up
@@ -62,4 +62,4 @@ Note that also the reactivation is bubbled into the parent chain, causing the su
 
 Note further that it is no longer needed to define a repetition rule at the task to handle a failure.
 
-![Image](assets/extensions/new-fault-handling-model.png)
+![Image](../assets/extensions/new-fault-handling-model.png)
